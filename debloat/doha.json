@@ -1,14 +1,14 @@
 {
   "response": [
     {
-      "filename": "crDroidAndroid-17.0-20261128-amogus_doha-v13.1-debloat.zip",
-      "download": "https://github.com/ishwar-chandra/amogus_doha_custom_rom/releases/download/crdroid-20261128/crDroidAndroid-17.0-20261128-amogus_doha-v13.1-debloat.zip",
-      "timestamp": 1795830333,
-      "sha256": "d189576c9edb233d8a7b93000c7d22fe048b9a0ee55bc1e7b17c4650bc47cda6",
-      "size": 1138317623,
-      "version": "13.1",
+      "filename": "crDroid-doha-20261209-debloat.zip",
+      "download": "https://github.com/ishwar-chandra/amogus_doha_custom_rom/releases/download/crdroid-20261210/crDroid-doha-20261209-debloat.zip",
+      "timestamp": 1796856169,
+      "sha256": "87116167de6707583ee82d6a95a711395ad78bd2d93488cb72875fa6cebe5ae0",
+      "size": 1144759042,
+      "version": "13.2",
       "buildtype": "user",
-      "os_patch_level": "2026-11-01",
+      "os_patch_level": "2026-12-01",
       "os_sdk_level": 37
     }
   ]
